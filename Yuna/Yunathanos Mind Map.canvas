@@ -27,7 +27,7 @@
 		{"id":"19192e53bc073510","type":"text","text":"Música realmente favorita:\n- Again & Again\nhttps://open.spotify.com/intl-pt/track/3Kh7jZ6QdVJJq63A3xRneN?si=2224d50dbef44673","x":-683,"y":569,"width":297,"height":176,"color":"5"},
 		{"id":"8a4cffaab8264f93","type":"text","text":"Com sua vida sendo uma constante repetição de dias atrás de dias, ela se viu apaixonada e se identificou com ela de uma maneira espiritual.","x":-534,"y":829,"width":285,"height":160,"color":"5"},
 		{"id":"ac6e99574917a868","type":"file","file":"Yuna/Notas/Relações Afetivas.md","x":121,"y":195,"width":339,"height":410,"color":"#0400ff"},
-		{"id":"9a8833f41d66d5b3","x":580,"y":332,"width":610,"height":574,"color":"#0400ff","type":"file","file":"Yuna/Notas/Preferências, gostos e desgostos.md"}
+		{"id":"9a8833f41d66d5b3","type":"file","file":"Yuna/Notas/Preferências, gostos e desgostos.md","x":580,"y":332,"width":610,"height":574,"color":"#0400ff"}
 	],
 	"edges":[
 		{"id":"373d41898091d89a","fromNode":"e4729c7f9e82a583","fromSide":"left","toNode":"86a47f3ed309936e","toSide":"top","color":"2","label":"Extrovertismo\n(Desconhecidos)"},
